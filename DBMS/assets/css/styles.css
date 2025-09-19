@@ -1,0 +1,17 @@
+body { background-color: #0b0c10; color: #c5c6c7; }
+.navbar { box-shadow: 0 2px 8px rgba(0,0,0,0.4); }
+.card { background-color: #1f2833; color: #c5c6c7; border: 1px solid #0b0c10; }
+.card-header { background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0)); border-bottom: 1px solid #0b0c10; }
+.table { color: #c5c6c7; }
+.table thead th { color: #66fcf1; border-bottom-color: #0b0c10; }
+.table-striped>tbody>tr:nth-of-type(odd) { --bs-table-accent-bg: rgba(255,255,255,0.03); }
+.btn-primary { background-color: #45a29e; border-color: #45a29e; }
+.btn-outline-primary { border-color: #45a29e; color: #45a29e; }
+.btn-outline-primary:hover { background-color: #45a29e; color: #0b0c10; }
+.form-control, .form-select { background-color: #0b0c10; color: #c5c6c7; border-color: #2b2e33; }
+.form-control:focus, .form-select:focus { background-color: #0b0c10; color: #e5e5e5; border-color: #66fcf1; box-shadow: 0 0 0 .2rem rgba(102,252,241,.15); }
+.font-monospace { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+#resultTable { font-size: .95rem; }
+#datasetMeta { opacity: .8; }
+.alert { background-color: #2b2e33; border-color: #8b2e2e; color: #ffb3b3; }
+footer { opacity: .75; }
